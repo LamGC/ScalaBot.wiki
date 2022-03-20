@@ -74,6 +74,11 @@
     // https://github.com/rubenlagus/TelegramBots/blob/master/telegrambots-abilities/src/main/java/org/telegram/abilitybots/api/bot/DefaultAbilities.java#L70
     // 默认不禁用.
     "disableBuiltInAbility": false,
+    // 是否自动更新 Telegram 机器人命令列表.
+    // 如果开启, 机器人将在扩展加载完成后, 收集命令信息并向 Telegram 更新命令列表.
+    // 更新后, 用户将会看到机器人可用的命令信息.
+    // 注意, 机器人关闭时不会还原命令列表.
+    "autoUpdateCommandList": false,
     // 机器人所使用的扩展.
     // 
     "extensions": [
