@@ -13,5 +13,5 @@
 ## 安装
 
 安装 ScalaBot 有两种方法：
-- [手动安装（支持 Windows、Linux）](Manual-installation.md)
-- [使用 Docker 安装（支持 Linux）](Install-with-docker.md)
+- [手动安装（支持 Windows、Linux）](Manual-installation)
+- [使用 Docker 安装（支持 Linux）](Install-with-docker)
