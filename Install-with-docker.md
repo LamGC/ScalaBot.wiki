@@ -2,7 +2,7 @@
 
 ## 受支持的标签
 ### 开发版
-开发版镜像由 Github Action 从 main 分支中自动构建并发布，不保证稳定性，请勿用于生产环境。  
+开发版镜像由 Github Action 从 main 分支中自动构建并发布，不保证稳定性，不建议用于生产环境。  
 镜像名称：
 ```text
 lamgc/scalabot:dev
@@ -28,13 +28,13 @@ docker run -d --name scalabot \
     -v <ScalaBot 数据目录>:/scalabot/data \
     lamgc/scalabot:latest
 ```
-如果为第一次使用 ScalaBot，那么镜像将会自动退出， 此时请前往 **ScalaBot 数据目录**中按需要修改配置文件，至少添加并启用一个 Telegram 机器人账号。  
+如果是第一次使用 ScalaBot，那么容器将会自动退出， 此时请前往 **ScalaBot 数据目录**中按需要修改配置文件，至少添加并启用一个 Telegram 机器人账号。  
 
 然后，再次启动 ScalaBot 容器：
 ```shell
 docker start scalabot
 ```
-首次启动 ScalaBot 时，会自动下载扩展包和相关依赖库，这可能需要一段时间，请耐心等待。
+启动 ScalaBot 时，会自动下载扩展包和相关依赖库，这可能需要一段时间，请耐心等待。
 
 ## 容器中的路径
 镜像中主要有三个路径：
